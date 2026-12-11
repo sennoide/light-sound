@@ -1,0 +1,21 @@
+---
+import LightSynth from "../components/LightSynth.jsx";
+import LightSound from "../components/LightSound.jsx";
+import LightVisualizer from "../components/LightVisualizer.jsx";
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Light to Sound</title>
+    <style is:global>
+      html, body { margin: 0; padding: 0; background: #0c0a12; }
+    </style>
+  </head>
+  <body>
+    <LightSynth client:only="react" />
+    <LightSound client:only="react" />
+    <LightVisualizer client:only="react" />
+  </body>
+</html>
